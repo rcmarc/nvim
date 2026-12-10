@@ -29,7 +29,10 @@ vim.pack.add({
 	'https://github.com/tpope/vim-fugitive',
 	'https://github.com/nvim-telescope/telescope-fzf-native.nvim',
 	'https://github.com/nvim-telescope/telescope.nvim',
+	'https://github.com/windwp/nvim-autopairs',
 })
+
+require('nvim-autopairs').setup()
 
 local telescope = require('telescope')
 pcall(telescope.load_extension, 'fzf')
