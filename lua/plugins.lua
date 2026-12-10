@@ -30,9 +30,17 @@ vim.pack.add({
 	'https://github.com/nvim-telescope/telescope-fzf-native.nvim',
 	'https://github.com/nvim-telescope/telescope.nvim',
 	'https://github.com/windwp/nvim-autopairs',
+	'https://github.com/sainnhe/gruvbox-material',
 })
 
 require('nvim-autopairs').setup()
+
+vim.o.background = 'dark'
+vim.g.gruvbox_material_background = 'soft'
+vim.g.gruvbox_material_better_performance = 1
+vim.g.gruvbox_material_float_style = 'blend'
+vim.g.gruvbox_material_diagnostic_virtual_text = 'colored'
+vim.cmd.colorscheme('gruvbox-material')
 
 local telescope = require('telescope')
 pcall(telescope.load_extension, 'fzf')
