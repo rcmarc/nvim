@@ -32,7 +32,8 @@ vim.cmd.colorscheme('gruvbox-material')
 
 local pick = require('mini.pick')
 pick.setup()
-vim.keymap.set('n', '<leader>ff', function() pick.builtin.files({ tool = 'git' }) end)
+vim.keymap.set('n', '<leader>ff', pick.builtin.files)
+vim.keymap.set('n', '<leader>fg', function() pick.builtin.files({ tool = 'git' }) end)
 vim.keymap.set('n', '<leader>fb', pick.builtin.buffers)
 vim.keymap.set('n', '<leader>fw', pick.builtin.grep_live)
 
